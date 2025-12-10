@@ -40,16 +40,16 @@ public class MusicScheduler {
             this.solutionCount++;
             printSchedule(schedule); // Print the found solution
             System.out.println("Do you want to see more solutions? (y/n)");
-            // String response = Dialog.readLine();
-            // switch (response) {
-            //     case "y":
-            //         return;
-            //     case "n":
-            //         System.exit(0);
-            //         break;
-            //     default:
-            //         break;
-            // }
+            String response = Dialog.readLine();
+            switch (response) {
+                case "y":
+                    return;
+                case "n":
+                    System.exit(0);
+                    break;
+                default:
+                    break;
+            }
             return;
         }
 
